@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.myapplication">
+    <!-- 🌐 Firebase / Network -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.MyApplication">
+        <activity
+            android:name=".QuizActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ProfileActivity"
+            android:exported="false" /> <!-- 🚀 SPLASH (LAUNCHER) -->
+        <activity
+            android:name=".ui.theme.SplashActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity> <!-- 🔐 AUTH (LOGIN / REGISTER) -->
+        <activity
+            android:name=".ui.AuthActivity"
+            android:exported="false" /> <!-- 🏠 MAIN (HOUSE LIST) -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="false" /> <!-- 🏰 HOUSE DETAIL (CHARACTERS) -->
+        <activity
+            android:name=".ui.HouseDetailActivity"
+            android:exported="false" /> <!-- ➕ ADD CHARACTER -->
+        <activity
+            android:name=".ui.AddCharacterActivity"
+            android:exported="false" /> <!-- 👤 PROFILE -->
+        <activity
+            android:name=".ui.ProfileActivity"
+            android:exported="false" /> <!-- 🏰 HOUSE SELECTION (OPSİYONEL / İLERİDE) -->
+        <activity
+            android:name=".ui.HouseSelectionActivity"
+            android:exported="false" />
+    </application>
+
+</manifest>

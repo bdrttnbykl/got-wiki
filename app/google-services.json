@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "917008124246",
+    "project_id": "got-companion-app-f8e62",
+    "storage_bucket": "got-companion-app-f8e62.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:917008124246:android:4418cc3db24ad6741beef7",
+        "android_client_info": {
+          "package_name": "com.example.myapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAXYDKGdCtL3kQQV6odhj7bXacDQRLi7Wc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
